@@ -1,5 +1,4 @@
 ---
-title: Home
 ---
 <link rel="stylesheet" href="stylesheet.css">
 # Curt'z Ballz Guest Book
